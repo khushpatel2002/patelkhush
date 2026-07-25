@@ -1,4 +1,4 @@
-# Khush Patel — Full Profile
+# Khush Patel - Full Profile
 
 > Khush Patel is a Founding Architect at Lyzr AI. He builds the reliability and safety layer for enterprise AI agents: an agent simulation engine, a Responsible AI guardrail system, and one of the first multi-cloud agent control planes. The Lyzr Agent Platform he helped build serves more than 80,000 users and Fortune 500 clients.
 
@@ -21,49 +21,49 @@ Khush Patel is a founding architect at Lyzr AI, an enterprise AI-agent company. 
 
 ## Experience
 
-### Founding Architect — Lyzr AI (Apr 2024 – present)
-Enterprise AI agent platform serving 80,000+ users and Fortune 500 clients. Earlier roles at the same company: Member of Technical Staff (Jan–Mar 2024), Software Development Engineer, and Consultant (Oct–Dec 2023). Architected the platform's core infrastructure from scratch; managed the full lifecycle of enterprise LLM deployment across 100+ models; designed the vector-based knowledge base system and the Responsible AI framework with embedded guardrails and hallucination management. Built a regulatory knowledge graph covering FINRA, FRB, OCC, EU AI Act, DORA, DFS, FDIC, and NAIC regulations, with continuous compliance monitoring that reduced audit findings to zero. Represented the company in federal regulatory consultations in Washington, DC.
+### Founding Architect - Lyzr AI (Apr 2024 - present)
+Enterprise AI agent platform serving 80,000+ users and Fortune 500 clients. Earlier roles at the same company: Member of Technical Staff (Jan-Mar 2024), Software Development Engineer, and Consultant (Oct-Dec 2023). Architected the platform's core infrastructure from scratch; managed the full lifecycle of enterprise LLM deployment across 100+ models; designed the vector-based knowledge base system and the Responsible AI framework with embedded guardrails and hallucination management. Built a regulatory knowledge graph covering FINRA, FRB, OCC, EU AI Act, DORA, DFS, FDIC, and NAIC regulations, with continuous compliance monitoring that reduced audit findings to zero. Represented the company in federal regulatory consultations in Washington, DC.
 
-### AI Engineer — Klimbb (Jun 2023 – Jan 2024)
+### AI Engineer - Klimbb (Jun 2023 - Jan 2024)
 Built an automated resume-analysis pipeline processing 10,000+ resumes, reducing screening labor by 60% and improving job-matching accuracy by 40%. Designed vision-LLM pipelines for interview video evaluation.
 
-### NLP/AI Researcher — Advanced Engineering School (Aug 2023 – Mar 2024)
+### NLP/AI Researcher - Advanced Engineering School (Aug 2023 - Mar 2024)
 Research on automated code generation and documentation with transformer-based language models for enterprise development workflows.
 
-### Software Developer / CAD Designer Intern — Innopolis University (Jun–Jul 2021)
+### Software Developer / CAD Designer Intern - Innopolis University (Jun-Jul 2021)
 Developed a cyber-physical system simulating a level-metering device for oil-industry simulator integration, in C# with 3D visualization.
 
-### ML Engineer / Data Scientist — Upwork, freelance (Jan 2020 – Jan 2023)
+### ML Engineer / Data Scientist - Upwork, freelance (Jan 2020 - Jan 2023)
 Independent machine learning and data science engagements for international clients.
 
 ## Selected work
 
-- **EthicalEye** — open-source, cross-lingual AI content-moderation model supporting 88 languages, built on XLM-RoBERTa. 10,000+ downloads on Hugging Face; adopted for production content moderation, reducing manual review by ~70%. Apache 2.0. https://patelkhush.com/ethicaleye/
-- **AgentDefender** — a neural-embedding defense and benchmark against prompt injection in LLM agents, deployed on Lyzr's production platform and published. https://patelkhush.com/agentdefender/
-- **Regulatory knowledge graph** — a financial-compliance knowledge graph spanning FINRA, FRB, OCC, EU AI Act, DORA, DFS, FDIC, and NAIC, powering continuous compliance monitoring. https://patelkhush.com/regulatory-knowledge-graph/
-- **Lyzr Agent Studio** — no-code enterprise AI agent platform serving 80,000+ users (522 Product Hunt upvotes). https://patelkhush.com/lyzr-agent-studio/
-- **Skott** — autonomous AI marketing agent producing 1,000+ pieces of content with no human intervention (424 Product Hunt upvotes). https://patelkhush.com/skott/
-- **Responsible AI engine** — Lyzr's production Responsible AI module: PII detection and redaction, toxicity metering, NSFW, gibberish, and prompt-injection detection, topic controls, and pluggable policy engines (OPA, Cedar, AWS Bedrock, Google Vertex guardrails). https://patelkhush.com/responsible-ai-engine/
-- **Agent Simulation Engine and Agent Improvement Engine** — a CI/CD-style platform for AI agents that tests them against realistic simulated scenarios, evaluates results with AI-powered judgment, analyzes failure patterns, and automatically improves agent configurations using reinforcement learning. https://patelkhush.com/agent-simulation-engine/
-- **Agent Control Plane** — among the first multi-cloud control planes for AI agents, built at Lyzr before Microsoft published the same pattern as a reference architecture. Agents defined by a single manifest ship through one pipeline to native agent runtimes on AWS and Google Cloud, with gated stage promotion, a kill switch, and a one-token gateway. https://patelkhush.com/control-plane/
-- **ShadowLM Trainer** — creator and maintainer of an open-source fine-tuning SDK for open models: 13 training methods, any hardware. Built at Lyzr Research Labs. https://patelkhush.com/shadowlm/ — https://github.com/open-gitagent/shadowLM
-- **OpenGAP, GitAgent, ComputerAgent** — contributor to the open-gitagent ecosystem: OpenGAP, a git-native standard for defining AI agents (2,800+ GitHub stars); GitAgent, a git-native agent whose identity, memory, and skills are version-controlled files (590+ stars); and ComputerAgent, a portable agent runtime. https://patelkhush.com/opengap/
+- **EthicalEye** - open-source, cross-lingual AI content-moderation model supporting 88 languages, built on XLM-RoBERTa. 10,000+ downloads on Hugging Face; adopted for production content moderation, reducing manual review by ~70%. Apache 2.0. https://patelkhush.com/ethicaleye/
+- **AgentDefender** - a neural-embedding defense and benchmark against prompt injection in LLM agents, deployed on Lyzr's production platform and published. https://patelkhush.com/agentdefender/
+- **Regulatory knowledge graph** - a financial-compliance knowledge graph spanning FINRA, FRB, OCC, EU AI Act, DORA, DFS, FDIC, and NAIC, powering continuous compliance monitoring. https://patelkhush.com/regulatory-knowledge-graph/
+- **Lyzr Agent Studio** - no-code enterprise AI agent platform serving 80,000+ users (522 Product Hunt upvotes). https://patelkhush.com/lyzr-agent-studio/
+- **Skott** - autonomous AI marketing agent producing 1,000+ pieces of content with no human intervention (424 Product Hunt upvotes). https://patelkhush.com/skott/
+- **Responsible AI engine** - Lyzr's production Responsible AI module: PII detection and redaction, toxicity metering, NSFW, gibberish, and prompt-injection detection, topic controls, and pluggable policy engines (OPA, Cedar, AWS Bedrock, Google Vertex guardrails). https://patelkhush.com/responsible-ai-engine/
+- **Agent Simulation Engine and Agent Improvement Engine** - a CI/CD-style platform for AI agents that tests them against realistic simulated scenarios, evaluates results with AI-powered judgment, analyzes failure patterns, and automatically improves agent configurations using reinforcement learning. https://patelkhush.com/agent-simulation-engine/
+- **Agent Control Plane** - among the first multi-cloud control planes for AI agents, built at Lyzr before Microsoft published the same pattern as a reference architecture. Agents defined by a single manifest ship through one pipeline to native agent runtimes on AWS and Google Cloud, with gated stage promotion, a kill switch, and a one-token gateway. https://patelkhush.com/control-plane/
+- **ShadowLM Trainer** - creator and maintainer of an open-source fine-tuning SDK for open models: 13 training methods, any hardware. Built at Lyzr Research Labs. https://patelkhush.com/shadowlm/ - https://github.com/open-gitagent/shadowLM
+- **OpenGAP, GitAgent, ComputerAgent** - contributor to the open-gitagent ecosystem: OpenGAP, a git-native standard for defining AI agents (2,800+ GitHub stars); GitAgent, a git-native agent whose identity, memory, and skills are version-controlled files (590+ stars); and ComputerAgent, a portable agent runtime. https://patelkhush.com/opengap/
 
 ## Recognition and press
 
-- Judge, GitAgent Hackathon (2026) — three-member judging panel for a global virtual hackathon (637 registrations worldwide, $1,000 prize pool) on the open GitAgent standard.
+- Judge, GitAgent Hackathon (2026) - three-member judging panel for a global virtual hackathon (637 registrations worldwide, $1,000 prize pool) on the open GitAgent standard.
 - Maker of 10+ Product Hunt launches with Top 5 Launch and Tastemaker badges (OpenGAP, Architect, Moltweet, LyzrGPT, Lyzr Agent Studio, Jazon 2.0).
 - EthicalEye featured in the Hugging Face community showcase; 10,000+ downloads.
 - Agent Simulation Engine featured in Indian Startup News coverage of Lyzr's $8M Series A (Dec 2025) and in The Next Web coverage of Lyzr's $100M Series B (Jul 2026), described as inspired by Yann LeCun's JEPA and running 10,000+ simulations per agent.
 
 ## Awards
 
-- Top Startup Award, TieCon 2025 Silicon Valley (TiE Silicon Valley) — selected from 500+ startups, received on behalf of Lyzr AI before 4,000+ attendees.
-- Top 10 of 600+ participants, Machine Hack Coupon Redemption Predict-A-Thon (2023) — top 1.7%, 94.2% accuracy; solution adopted by the sponsor.
+- Top Startup Award, TieCon 2025 Silicon Valley (TiE Silicon Valley) - selected from 500+ startups, received on behalf of Lyzr AI before 4,000+ attendees.
+- Top 10 of 600+ participants, Machine Hack Coupon Redemption Predict-A-Thon (2023) - top 1.7%, 94.2% accuracy; solution adopted by the sponsor.
 - Winner (1st place), GoOpenSource Hackathon (2024), TEAM FORCE Alliance.
-- Winner (2nd place), GOSH-2 International Hackathon (2024) — LLM-based semantic search built in 24 hours.
+- Winner (2nd place), GOSH-2 International Hackathon (2024) - LLM-based semantic search built in 24 hours.
 - Featured participant (top 50 of 300+), Kazan Digital Art Innovation Challenge (2021).
-- Merit-based scholarship, 75% of tuition, Innopolis University (2020–present).
+- Merit-based scholarship, 75% of tuition, Innopolis University (2020-present).
 
 ## Advisory work
 
@@ -89,6 +89,6 @@ Talks:
 
 ## Education
 
-- B.Eng. Computer Science (Data Science & Applied AI), Innopolis University (2020–present). 75% merit-based tuition scholarship; International Student Ambassador.
+- B.Eng. Computer Science (Data Science & Applied AI), Innopolis University (2020-present). 75% merit-based tuition scholarship; International Student Ambassador.
 - Machine Learning Engineering for Production (MLOps) Specialization, Coursera (2023).
 - Elements of AI, University of Helsinki (2019).
