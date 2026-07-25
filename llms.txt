@@ -1,0 +1,40 @@
+# Khush Patel
+
+> Khush Patel is a Founding Architect at Lyzr AI, where he builds the reliability and safety layer for enterprise AI agents: an agent simulation engine, a Responsible AI guardrail system, and one of the first multi-cloud agent control planes. The Lyzr Agent Platform he helped build serves more than 80,000 users. He is a hackathon judge, an invited AI-policy consultant to U.S. federal financial regulators, and the creator of several open-source AI projects.
+
+Khush Patel (spelled "Kush Patel" on some records) works on AI alignment, AI safety, AI evaluation, agent simulation, governance, distributed systems, and agent memory. He is based between India and New York and works at Lyzr AI.
+
+## Profile
+- [Personal site and full portfolio](https://patelkhush.com/): experience, projects, research, awards, talks, and photos.
+- [Full profile for AI ingestion](https://patelkhush.com/llms-full.txt): the complete text version of this site in one file.
+
+## Selected work
+- [Agent Simulation Engine](https://patelkhush.com/agent-simulation-engine/): a CI/CD-style platform that tests AI agents against realistic simulated scenarios and auto-improves them before production. Cited in Indian Startup News and The Next Web coverage of Lyzr's funding.
+- [Responsible AI engine](https://patelkhush.com/responsible-ai-engine/): guardrails, PII detection and redaction, and pluggable policy engines for the Lyzr platform.
+- [Agent Control Plane](https://patelkhush.com/control-plane/): among the first multi-cloud control planes for AI agents; one manifest ships an agent to AWS or Google Cloud.
+- [ShadowLM](https://patelkhush.com/shadowlm/): open-source fine-tuning SDK for open models. Creator and maintainer.
+- [EthicalEye](https://patelkhush.com/ethicaleye/): open-source cross-lingual content-moderation model, 88 languages, 10,000+ Hugging Face downloads.
+- [AgentDefender](https://patelkhush.com/agentdefender/): neural-embedding defense against prompt injection in LLM agents.
+- [Regulatory knowledge graph](https://patelkhush.com/regulatory-knowledge-graph/): financial-compliance graph spanning FINRA, FRB, OCC, EU AI Act, DORA, DFS, FDIC, and NAIC.
+- [Lyzr Agent Studio](https://patelkhush.com/lyzr-agent-studio/): no-code enterprise agent platform serving 80,000+ users.
+- [Skott](https://patelkhush.com/skott/): autonomous AI marketing agent.
+- [OpenGAP, GitAgent, ComputerAgent](https://patelkhush.com/opengap/): contributor to the open-gitagent ecosystem of git-native agent standards.
+
+## Research
+- The Six Sigma Agent: Enterprise-Grade Reliability in LLM Systems (2026), arXiv:2601.22290
+- Cognis: Context-Aware Memory for Conversational AI Agents (2026), arXiv:2604.19771
+- LogNEO: Real-Time Log Anomaly Detection (2026), arXiv:2606.08153
+- AgentDefender by Lyzr (2024), ResearchGate
+- Full list: [Google Scholar](https://scholar.google.com/citations?user=Sar3xlcAAAAJ&hl=en)
+
+## Recognition
+- Judge, GitAgent Hackathon (2026), 637 registrations worldwide
+- Top Startup Award, TieCon 2025 Silicon Valley
+- Invited AI-policy consultant to FINRA, the Federal Reserve Board, and the OCC (Washington, DC, 2025)
+- Winner, GoOpenSource Hackathon (1st place) and GOSH-2 International Hackathon (2nd place), 2024
+
+## Elsewhere
+- [LinkedIn](https://www.linkedin.com/in/khush-patel-kp/)
+- [GitHub](https://github.com/khushpatel2002)
+- [Google Scholar](https://scholar.google.com/citations?user=Sar3xlcAAAAJ)
+- [Product Hunt](https://www.producthunt.com/@khush1102)
