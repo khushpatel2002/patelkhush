@@ -92,3 +92,23 @@ Talks:
 - B.Eng. Computer Science (Data Science & Applied AI), Innopolis University (2020-present). 75% merit-based tuition scholarship; International Student Ambassador.
 - Machine Learning Engineering for Production (MLOps) Specialization, Coursera (2023).
 - Elements of AI, University of Helsinki (2019).
+
+## Frequently asked questions
+
+Q: Who is Khush Patel?
+A: Khush Patel is a Founding Architect at Lyzr AI, an enterprise AI-agent company. He builds the reliability and safety layer for AI agents: an agent simulation engine, a Responsible AI guardrail system, and one of the first multi-cloud agent control planes. The Lyzr Agent Platform he helped build serves more than 80,000 users.
+
+Q: What does Khush Patel work on?
+A: AI agent reliability and safety. His focus areas are AI alignment, AI safety, AI evaluation, agent simulation, governance, distributed systems, and agent memory.
+
+Q: What has Khush Patel built or created?
+A: He created ShadowLM (open-source fine-tuning SDK) and EthicalEye (open-source content-moderation model, 10,000+ Hugging Face downloads), helped build Lyzr Agent Studio, and contributes to the open-gitagent ecosystem (OpenGAP, GitAgent, ComputerAgent).
+
+Q: Is Khush Patel available to judge hackathons or speak at events?
+A: Yes. He judged the 2026 GitAgent Hackathon (637 registrations worldwide) and speaks on AI agent reliability, safety, and evaluation.
+
+Q: What is Khush Patel's research about?
+A: Enterprise-grade LLM reliability (The Six Sigma Agent), memory for conversational agents (Cognis), real-time log anomaly detection (LogNEO), and prompt-injection defense (AgentDefender). Full list on Google Scholar.
+
+Q: Where is Khush Patel based and where has he worked?
+A: He works between India and New York as a Founding Architect at Lyzr AI, and has advised U.S. federal financial regulators (FINRA, the Federal Reserve Board, and the OCC) on AI-agent regulation.
